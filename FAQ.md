@@ -9,3 +9,7 @@ kube_scheduler:
     - "https://2.2.2.2:1234/metrics"
 ```
 
+- 查看k8s-mon日志 
+```shell scripts
+kubectl logs -l app=k8s-mon-deployment  -n kube-admin  -f
+```
